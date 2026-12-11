@@ -1,0 +1,31 @@
+
+.container {
+    border: 1px solid gray;
+    padding: 10px;
+}
+
+h3 {
+    margin-top: 5px;
+}
+
+.card {
+    display: inline-block;
+    width: 115px;
+    height: 135px;
+    margin: 5px;
+    padding: 10px;
+    text-align: center;
+    vertical-align: top;
+}
+
+.book {
+    background-color: #b5b52c;
+}
+
+.headphones {
+    background-color: #d92759;
+}
+
+.watch {
+    background-color: #add8e6;
+}
